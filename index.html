@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MERPATI AIRLINE — E-Boarding Pass</title>
+  <title>BLUE AIRLINE — E-Boarding Pass</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -96,7 +96,7 @@
     const DEFAULT_CONFIG = {
       playlistUrl: "https://open.spotify.com/", // <-- Ganti dengan link playlist Spotify / YouTube Music kamu
       whatsappNumber: "6281234567890",        // <-- Ganti dengan nomor WhatsApp kamu (awalan 62)
-      cabinMessage: "Selamat menempuh perjalanan pulang ya sayang. Pasang earphone-nya, dengerin playlist ini dari awal sampai kamu mendarat dengan selamat. Hati-hati di jalan!"
+      cabinMessage: "Selamat menempuh perjalanan pulang ya. Pasang earphone-nya, dengerin playlist ini dari awal sampai kamu mendarat dengan selamat. Hati-hati di jalan!"
     };
   </script>
 
@@ -104,7 +104,7 @@
   <header class="max-w-md mx-auto px-4 pt-4 pb-2 flex items-center justify-between">
     <div class="flex items-center gap-2 text-xs text-slate-300 mono">
       <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-      <span>MERPATI E-TICKET SYSTEM</span>
+      <span>BLUE E-TICKET SYSTEM</span>
     </div>
     <button onclick="openConfigModal()" class="text-xs bg-white/10 hover:bg-white/20 text-white px-3 py-1.5 rounded-full border border-white/15 backdrop-blur transition flex items-center gap-1.5">
       <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
@@ -121,7 +121,7 @@
       <div class="rounded-2xl overflow-hidden shadow-2xl border border-white/10">
         <!-- Merpati Airline Header -->
         <div class="merpati-header px-6 py-6 text-center text-white">
-          <p class="mono text-[10px] tracking-[0.25em] uppercase opacity-90 mb-2">MERPATI AIRLINE</p>
+          <p class="mono text-[10px] tracking-[0.25em] uppercase opacity-90 mb-2">BIRU AIRLINE</p>
           <div class="flex items-center justify-center gap-3">
             <!-- Emblem Burung -->
             <div class="w-11 h-11 rounded-full bg-white text-[#0738A8] flex items-center justify-center shadow-md shrink-0">
@@ -257,7 +257,7 @@
 
         <!-- Blue Header -->
         <div class="merpati-header px-5 py-5 text-center text-white relative z-10">
-          <p class="mono text-[10px] tracking-[0.25em] uppercase opacity-90 mb-1.5">MERPATI AIRLINE</p>
+          <p class="mono text-[10px] tracking-[0.25em] uppercase opacity-90 mb-1.5">BLUE AIRLINE</p>
           <div class="flex items-center justify-center gap-2.5">
             <div class="w-10 h-10 rounded-full bg-white text-[#0738A8] flex items-center justify-center shadow shrink-0">
               <svg class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
@@ -420,7 +420,7 @@
           <span>🎙️ CAPTAIN'S IN-FLIGHT ANNOUNCEMENT</span>
         </div>
         <p id="display-cabin-msg" class="text-sm text-slate-200 leading-relaxed italic">
-          "Selamat menempuh perjalanan pulang ya sayang. Pasang earphone-nya, dengerin playlist ini dari awal sampai kamu mendarat dengan selamat. Hati-hati di jalan!"
+          "Selamat menempuh perjalanan pulang. Pasang earphone-nya, dengerin playlist ini dari awal sampai kamu mendarat dengan selamat. Hati-hati di jalan!"
         </p>
       </div>
 
@@ -469,10 +469,10 @@
           <!-- Sweet Welcome Card -->
           <div class="bg-blue-50 border-l-4 border-[#0738A8] p-4 rounded-r-xl">
             <p class="font-bold text-sm text-[#0738A8] mb-1">
-              Alhamdulillah, selamat sampai di <span id="arrival-city-name">Solo</span>, <span id="arrival-passenger-name">Sayang</span>! 🤍
+              Yayyy, selamat sampai di <span id="arrival-city-name">Solo</span>, <span id="arrival-passenger-name">Sayang</span>! 🤍
             </p>
             <p class="text-xs text-gray-700 leading-relaxed">
-              Jangan lupa langsung istirahat, minum air putih, dan kabarin orang tersayang kamu kalau kamu sudah mendarat dengan selamat ya.
+              Jangan lupa langsung istirahat, minum air putih, dan kabari orang tersayang kamu kalau kamu sudah sampai dengan selamat ya.
             </p>
           </div>
 
@@ -545,7 +545,7 @@
                 Lagu-lagunya pas banget 🎧
               </button>
               <button type="button" onclick="toggleQuickTag(this, 'Suara announcer-nya gemes 🎙️')" class="tag-pill text-[11px] bg-white border border-gray-300 text-gray-700 px-2.5 py-1 rounded-full font-medium transition">
-                Suara announcer-nya gemes 🎙️
+                Lagunya aku banget🎙️
               </button>
               <button type="button" onclick="toggleQuickTag(this, 'Perjalanan lancar jaya 🛵')" class="tag-pill text-[11px] bg-white border border-gray-300 text-gray-700 px-2.5 py-1 rounded-full font-medium transition">
                 Perjalanan lancar jaya 🛵
@@ -1021,9 +1021,9 @@
 📸 *(Foto laporan sampai siap dikirim di bawah ini)*` : "";
 
       const message =
-`✈️ *LAPORAN KEDATANGAN — MERPATI AIRLINE*
+`✈️ *LAPORAN KEDATANGAN — BLUE AIRLINE*
 
-Halo sayang, aku sudah sampai di *${tripState.toCity} (${tripState.toCode})* dengan selamat! 🤍
+Halo , aku sudah sampai di *${tripState.toCity} (${tripState.toCode})* dengan selamat! 🤍
 
 👤 *Penumpang:* ${toTitleCase(tripState.passengerName)}
 🛫 *Rute:* ${tripState.fromCity} (${tripState.fromCode}) » ${tripState.toCity} (${tripState.toCode})
